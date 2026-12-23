@@ -1,0 +1,6 @@
+{
+  "name": "DIO Auth — Tela de Login com Validação em TypeScript",
+  "description": "Aplicação React e TypeScript com React Hook Form e Axios para autenticação com validação acessível, inspirada no desafio trilha-react-desafio-4 da DIO.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
